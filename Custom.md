@@ -2,7 +2,7 @@ KoresProxy provides ways to generate additional bytecode-level instructions to p
 
 ## CustomGen
 
-The custom gen is used to add instructions after invocation of `invoke` method of `InvocationHandler`, an example of use case is to invoke super method of current proxy class, which is not possible thorugh `InvocationHandler` (is possible through MethodHandle, but is not easy to achieve and can result in permission exceptions).
+The custom gen is used to add instructions after invocation of `invoke` method of `InvocationHandler`, an example of use case is to invoke super method of current proxy class, which is not possible thorugh `InvocationHandler` (is possible through MethodHandle, but is not easy to achieve and can result in access exceptions).
 
 ### Let's try
 
