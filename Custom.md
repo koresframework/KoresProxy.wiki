@@ -62,7 +62,7 @@ public static class ReadmeCustomGen implements CustomGen {
 
 ###### Generated method
 
-The generated method looks something like:
+The generated method looks like:
 
 ```java
 public int hash() {
@@ -85,7 +85,7 @@ This one is like `CustomGen`, but instead of inserting instructions after `Invoc
 
 #### Modifying parameters
 
-This `CustomHandlerGenerator` will multiply both parameters `a` and `b` by `10`, and then assign the results:
+This `CustomHandlerGenerator` generates multiplication parameters `a` and `b` by `10`, and then assign the results:
 
 ```java
 @Test
@@ -140,7 +140,7 @@ public static class ReadmeCustomHGenerator implements CustomHandlerGenerator {
 
 ###### Generated method
 
-The generated method looks something like:
+The generated method looks like:
 
 ```java
 public int calc(int a, int b) {
@@ -216,7 +216,7 @@ public static class ReadmeCustomHGenerator implements CustomHandlerGenerator {
 
 ###### Generated method
 
-The generated method looks something like:
+The generated method looks like:
 
 ```java
 public int calc(int a, int b) {
@@ -296,7 +296,7 @@ public static class ReadmeCustomHGenerator implements CustomHandlerGenerator {
 
 ###### Generated method
 
-The generated method looks something like:
+The generated method looks like:
 
 ```java
 Object result = arg0 * arg1;
