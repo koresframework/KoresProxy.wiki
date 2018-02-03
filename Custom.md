@@ -310,7 +310,7 @@ return (Integer) result;
 
 ## Custom
 
-Custom is the master guy here, with `Custom` you can add fields using `Custom.Property`, control whether methods should have their spec cached or not and provide `CustomGens` and `CustomHandlerGenerators` to provide more functionalities.
+Custom is the master guy here, with Custom you can add fields using Custom.Property, control which methods should have their spec cached or not and provide CustomGens and CustomHandlerGenerators to provide more functionalities.
 
 `Custom` is commonly used to generate direct invocations of methods based on user input (without leaving all the hard work of writing the generator to the user).
 
