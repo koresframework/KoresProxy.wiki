@@ -58,7 +58,7 @@ public static class ReadmeCustomGen implements CustomGen {
 }
 ```
 
-Note that you need to cast `returnVariable` value to `Integer.TYPE` before applying the operation, this is because `InvocationHandler#invoke` returns an `Object`, and you are manipulating this object, also you need to cast the operation result before assigning `returnVariable` to the value.
+**Note** that you need to cast `returnVariable` value to `Integer.TYPE` before applying the operation, this is because `InvocationHandler#invoke` returns an `Object`, and you are manipulating this object, also you need to cast the operation result before assigning `returnVariable` to it.
 
 ###### Generated method
 
