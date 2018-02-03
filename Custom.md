@@ -79,7 +79,7 @@ public int hash() {
 
 ## CustomHandlerGenerator
 
-This one is like `CustomGen`, but instead of inserting instructions after `InvocationHandler#invoke`, this inserts before. Also this generator can disable generation of `InvocationHandler#invoke` (which disables `CustomGen`s too).
+This one is like `CustomGen`, but instead of inserting instructions after `InvocationHandler#invoke`, this inserts before. Also this generator can disable generation of `InvocationHandler#invoke` (which disables `CustomGens` too).
 
 ### Let's try
 
@@ -310,13 +310,13 @@ return (Integer) result;
 
 ## Custom
 
-Custom is the master guy here, with `Custom` you can add fields using `Custom.Property`, control whether methods should have their spec cached or not and provide `CustomGen`s and `CustomHandlerGenerator`s to provide more functionalities.
+Custom is the master guy here, with `Custom` you can add fields using `Custom.Property`, control whether methods should have their spec cached or not and provide `CustomGens` and `CustomHandlerGenerators` to provide more functionalities.
 
 `Custom` is commonly used to generate direct invocations of methods based on user input (without leaving all the hard work of writing the generator to the user).
 
 **Note**: The field name is not the same name as the name provided to `Property`, to get the field name of property use `Util#getAdditionalPropertyFieldName` with the property name or `Custom.Property#getFieldName`.
 
-If you want examples of `Custom`s see [this package](https://github.com/JonathanxD/KoresProxy/blob/master/src/main/java/com/github/jonathanxd/koresproxy/gen/direct).
+If you want examples of `Customs` see [this package](https://github.com/JonathanxD/KoresProxy/blob/master/src/main/java/com/github/jonathanxd/koresproxy/gen/direct).
 
 ## Builtin customs
 
