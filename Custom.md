@@ -318,45 +318,45 @@ Custom is the master guy here, with Custom you can add fields using Custom.Prope
 
 If you want examples of `Customs` see [this package](https://github.com/JonathanxD/KoresProxy/blob/master/src/main/java/com/github/jonathanxd/koresproxy/gen/direct).
 
-## Builtin customs
+### Builtin customs
 
-### INVOKE_SUPER | CustomGen
+#### INVOKE_SUPER | CustomGen
 
 Builtin custom gen that allows `InvocationHandler` to invoke `super` method. To invoke a super method you need to return `InvokeSuper.INSTANCE` or `InvokeSuper.INVOKE_SUPER` as `InvocationHandler#invoke` result. 
 
-### DirectToFunction / Custom
+#### DirectToFunction / Custom
 
 Directly invoke a Java 8 `Function` for each invoked method.
 
-### DirectToResolveMethod / Custom
+#### DirectToResolveMethod / Custom
 
 Directly invoke to a target method.
 
-### DynamicLazyInstance / Custom
+#### DynamicLazyInstance / Custom
 
 Delegates to evaluated instance of a lazy evaluator.
  
 This uses a dynamic bootstrap to resolve type of evaluated instance without evaluating the object. This type is used to resolve method to invoke.
 
-### LazyInstance / Custom
+#### LazyInstance / Custom
 
 Delegates to evaluated instance of a lazy evaluator.
 
 This uses specified static type to resolve methods.
 
-### MutableInstance / Custom
+#### MutableInstance / Custom
 
 Delegates invocations to a instance that can be changed. (A static base type is needed).
 
-### DirectInvocationCustom.Static / Custom
+#### DirectInvocationCustom.Static / Custom
 
 Delegates invocations to static methods of a class.
 
-### DirectInvocationCustom.Instance / Custom
+#### DirectInvocationCustom.Instance / Custom
 
 Delegates invocations methods of an instance.
 
-### DirectInvocationCustom.MultiInstanceResolved / Custom
+#### DirectInvocationCustom.MultiInstanceResolved / Custom
 
 Delegates invocations methods to different instances resolved based on methods.
 
