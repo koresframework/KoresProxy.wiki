@@ -79,7 +79,7 @@ public int hash() {
 
 ## CustomHandlerGenerator
 
-This one is like `CustomGen`, but instead of inserting instructions after `InvocationHandler#invoke`, this inserts before. Also generation of `InvocationHandler#invoke` can be disabled.
+This one is like `CustomGen`, but instead of inserting instructions after `InvocationHandler#invoke`, this inserts before. Also this generator can disable generation of `InvocationHandler#invoke` (which disables `CustomGen`s too).
 
 ### Let's try
 
