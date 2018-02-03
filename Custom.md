@@ -1,6 +1,6 @@
 KoresProxy provides ways to generate additional bytecode-level instructions to proxy methods, also provide way to generate entire body of proxy methods, which can result in methods with zero-overhead invocation.
 
-## CustomGen
+# CustomGen
 
 The custom gen is used to add instructions after invocation of `invoke` method of `InvocationHandler`, an example of use case is to invoke super method of current proxy class, which is not possible thorugh `InvocationHandler` (is possible through MethodHandle, but is not easy to achieve and can result in permission exceptions).
 
@@ -360,14 +360,14 @@ Delegates invocations methods of an instance.
 
 Delegates invocations methods to different instances resolved based on methods.
 
-## GenEnv
+# GenEnv
 
 Environment that provides additional information of generation and parameters to control instructions generation.
 
-###### mayProceed
+##### mayProceed
 
 Parameter that defines whether generator should continue calling `CustomHandlerGenerator` to generate additional instructions before `InvocationHandler#invoke`.
 
-###### invokeHandler
+##### invokeHandler
 
 Parameter that defines whether the generator should generate invocation of `InvocationHandler#invoke` or not.
